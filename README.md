@@ -12,7 +12,6 @@
   + [1. Installation](#1-installation)
   + [2. How to Run](#2-how-to-run)
   + [3. Commands](#3-commands)
-  + [4. How to Test](#4-how-to-test)
 
 ## General
 
